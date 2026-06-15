@@ -1,0 +1,13 @@
+{
+  "name": "flash-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Flash Cart Android App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

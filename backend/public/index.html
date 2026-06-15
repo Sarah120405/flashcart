@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flash Cart — Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-area">
+                <div class="logo-icon">⚡</div>
+                <h1>Flash<span>Cart</span></h1>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="active"><span class="icon">📦</span> Products</a>
+                <a href="#add-section"><span class="icon">➕</span> Add Product</a>
+            </nav>
+            <div class="sidebar-footer">
+                <p>Status: <span class="status-indicator online"></span> Online</p>
+                <small>v1.0.0 (Portfolio)</small>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="top-bar">
+                <h2>Product Manager</h2>
+                <div class="system-stats">
+                    <div class="stat-badge">
+                        <span class="stat-lbl">Total Items:</span>
+                        <span id="total-count" class="stat-val">0</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content-body">
+                <!-- Add Product Form Section -->
+                <section id="add-section" class="card form-card">
+                    <div class="card-header">
+                        <h3>⚡ Add New Product</h3>
+                        <p>Fill out the details below to add a product to the catalog.</p>
+                    </div>
+                    <form id="add-product-form" class="form-grid">
+                        <div class="form-group">
+                            <label for="stringResourceId">Product Name</label>
+                            <input type="text" id="stringResourceId" required placeholder="e.g. Fresh Mango">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="itemCategoryId">Category</label>
+                            <select id="itemCategoryId" required>
+                                <option value="" disabled selected>Select Category</option>
+                                <option value="Fresh Fruits">Fresh Fruits</option>
+                                <option value="Fresh Vegetables">Fresh Vegetables</option>
+                                <option value="Beverages">Beverages</option>
+                                <option value="Munchies">Munchies</option>
+                                <option value="Bread and Biscuit">Bread and Biscuit</option>
+                                <option value="Packaged Food">Packaged Food</option>
+                                <option value="Sweet Tooth">Sweet Tooth</option>
+                                <option value="Bath Body">Bath Body</option>
+                                <option value="Kitchen Essentials">Kitchen Essentials</option>
+                                <option value="Cleaning Essentials">Cleaning Essentials</option>
+                                <option value="Pet Care">Pet Care</option>
+                                <option value="Stationery">Stationery</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="itemQuantity">Quantity/Weight</label>
+                            <input type="text" id="itemQuantity" required placeholder="e.g. 1 kg, 500 g, 250 ml">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="item_price">Price (Rs.)</label>
+                            <input type="number" id="item_price" required min="1" placeholder="e.g. 150">
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="imageResourceId">Product Image URL</label>
+                            <input type="url" id="imageResourceId" required
+                                placeholder="e.g. https://images.unsplash.com/photo-...">
+                            <small class="hint">Use a public Unsplash image link or standard online image
+                                resource.</small>
+                        </div>
+
+                        <div class="form-actions full-width">
+                            <button type="submit" class="btn btn-primary">Create Product</button>
+                            <button type="reset" class="btn btn-secondary">Clear Form</button>
+                        </div>
+                    </form>
+                    <div id="form-message" class="message-banner"></div>
+                </section>
+
+                <!-- Product List Section -->
+                <section class="products-section">
+                    <div class="section-header">
+                        <h3>📦 Product Catalog</h3>
+                        <div class="filter-controls">
+                            <button class="filter-btn active" data-category="all">All</button>
+                            <button class="filter-btn" data-category="Fresh Fruits">Fruits</button>
+                            <button class="filter-btn" data-category="Fresh Vegetables">Vegetables</button>
+                            <button class="filter-btn" data-category="Beverages">Beverages</button>
+                        </div>
+                    </div>
+
+                    <div id="products-grid" class="products-grid">
+                        <!-- Dynamic items loaded here -->
+                        <div class="loading-state">
+                            <div class="spinner"></div>
+                            <p>Loading catalog...</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="admin.js"></script>
+</body>
+
+</html>

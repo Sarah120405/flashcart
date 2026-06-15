@@ -1,0 +1,247 @@
+[
+  {
+    "stringResourceId": "Banana Robusta",
+    "itemCategoryId": "Fresh Fruits",
+    "itemQuantity": "1 kg",
+    "item_price": 90,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/banana.png"
+  },
+  {
+    "stringResourceId": "Papaya Semi Ripe",
+    "itemCategoryId": "Fresh Fruits",
+    "itemQuantity": "1 kg",
+    "item_price": 75,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/papaya.png"
+  },
+  {
+    "stringResourceId": "Pomegranate",
+    "itemCategoryId": "Fresh Fruits",
+    "itemQuantity": "1 kg",
+    "item_price": 200,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/pomegranate.png"
+  },
+  {
+    "stringResourceId": "Cherry",
+    "itemCategoryId": "Fresh Fruits",
+    "itemQuantity": "100 g",
+    "item_price": 199,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/cherry.png"
+  },
+  {
+    "stringResourceId": "Green Grapes",
+    "itemCategoryId": "Fresh Fruits",
+    "itemQuantity": "500 g",
+    "item_price": 65,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/grapes.png"
+  },
+  {
+    "stringResourceId": "Kiwi Green",
+    "itemCategoryId": "Fresh Fruits",
+    "itemQuantity": "250 g",
+    "item_price": 109,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/kiwi.png"
+  },
+  {
+    "stringResourceId": "Peach",
+    "itemCategoryId": "Fresh Fruits",
+    "itemQuantity": "500 g",
+    "item_price": 230,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/peach.png"
+  },
+  {
+    "stringResourceId": "Strawberry",
+    "itemCategoryId": "Fresh Fruits",
+    "itemQuantity": "200 g",
+    "item_price": 80,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/strawberry.png"
+  },
+  {
+    "stringResourceId": "Watermelon",
+    "itemCategoryId": "Fresh Fruits",
+    "itemQuantity": "1 kg",
+    "item_price": 60,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/watermelon.png"
+  },
+  {
+    "stringResourceId": "Bisleri Water",
+    "itemCategoryId": "Beverages",
+    "itemQuantity": "1 l",
+    "item_price": 20,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/bisleri.png"
+  },
+  {
+    "stringResourceId": "Pepsi Can",
+    "itemCategoryId": "Beverages",
+    "itemQuantity": "250 ml",
+    "item_price": 35,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/pepsi.png"
+  },
+  {
+    "stringResourceId": "Real Pomegranate Juice",
+    "itemCategoryId": "Beverages",
+    "itemQuantity": "1 l",
+    "item_price": 121,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/realfruitjuice.png"
+  },
+  {
+    "stringResourceId": "Roohafza Bottle",
+    "itemCategoryId": "Beverages",
+    "itemQuantity": "750 ml",
+    "item_price": 175,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/roohafza.png"
+  },
+  {
+    "stringResourceId": "Tomato",
+    "itemCategoryId": "Fresh Vegetables",
+    "itemQuantity": "500 g",
+    "item_price": 20,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/tomato.png"
+  },
+  {
+    "stringResourceId": "Potato",
+    "itemCategoryId": "Fresh Vegetables",
+    "itemQuantity": "500 g",
+    "item_price": 15,
+    "imageResourceId": "https://trainings.internshala.com/uploads/android/grocery_delivery_app/potato.png"
+  },
+  {
+    "stringResourceId": "Carrot Red",
+    "itemCategoryId": "Fresh Vegetables",
+    "itemQuantity": "500 g",
+    "item_price": 40,
+    "imageResourceId": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Fresh Broccoli",
+    "itemCategoryId": "Fresh Vegetables",
+    "itemQuantity": "1 pc",
+    "item_price": 80,
+    "imageResourceId": "https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Spinach Bunch",
+    "itemCategoryId": "Fresh Vegetables",
+    "itemQuantity": "250 g",
+    "item_price": 30,
+    "imageResourceId": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Potato Chips Classic",
+    "itemCategoryId": "Munchies",
+    "itemQuantity": "100 g",
+    "item_price": 50,
+    "imageResourceId": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Roasted Almonds",
+    "itemCategoryId": "Munchies",
+    "itemQuantity": "200 g",
+    "item_price": 290,
+    "imageResourceId": "https://images.unsplash.com/photo-1508061253366-f7da158b6d96?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Nachos Cheese",
+    "itemCategoryId": "Munchies",
+    "itemQuantity": "150 g",
+    "item_price": 90,
+    "imageResourceId": "https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Whole Wheat Bread",
+    "itemCategoryId": "Bread and Biscuit",
+    "itemQuantity": "400 g",
+    "item_price": 45,
+    "imageResourceId": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Chocolate Cookies",
+    "itemCategoryId": "Bread and Biscuit",
+    "itemQuantity": "150 g",
+    "item_price": 75,
+    "imageResourceId": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Instant Masala Noodles",
+    "itemCategoryId": "Packaged Food",
+    "itemQuantity": "280 g",
+    "item_price": 60,
+    "imageResourceId": "https://images.unsplash.com/photo-1612966608967-312ba599102e?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Tomato Ketchup",
+    "itemCategoryId": "Packaged Food",
+    "itemQuantity": "500 g",
+    "item_price": 120,
+    "imageResourceId": "https://images.unsplash.com/photo-1607305387299-a3d9611cd46f?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Organic Honey",
+    "itemCategoryId": "Packaged Food",
+    "itemQuantity": "250 g",
+    "item_price": 195,
+    "imageResourceId": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Dark Chocolate Bar",
+    "itemCategoryId": "Sweet Tooth",
+    "itemQuantity": "80 g",
+    "item_price": 150,
+    "imageResourceId": "https://images.unsplash.com/photo-1549007994-cb92ca8a3b77?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Vanilla Ice Cream",
+    "itemCategoryId": "Sweet Tooth",
+    "itemQuantity": "500 ml",
+    "item_price": 180,
+    "imageResourceId": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Aloe Vera Soap",
+    "itemCategoryId": "Bath Body",
+    "itemQuantity": "125 g",
+    "item_price": 45,
+    "imageResourceId": "https://images.unsplash.com/photo-1607006342411-9a336f2688a5?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Herbal Shampoo",
+    "itemCategoryId": "Bath Body",
+    "itemQuantity": "200 ml",
+    "item_price": 220,
+    "imageResourceId": "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Refined Sunflower Oil",
+    "itemCategoryId": "Kitchen Essentials",
+    "itemQuantity": "1 l",
+    "item_price": 170,
+    "imageResourceId": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Basmati Rice Premium",
+    "itemCategoryId": "Kitchen Essentials",
+    "itemQuantity": "1 kg",
+    "item_price": 140,
+    "imageResourceId": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Liquid Dishwasher",
+    "itemCategoryId": "Cleaning Essentials",
+    "itemQuantity": "500 ml",
+    "item_price": 105,
+    "imageResourceId": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Dry Dog Food",
+    "itemCategoryId": "Pet Care",
+    "itemQuantity": "1.2 kg",
+    "item_price": 380,
+    "imageResourceId": "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "stringResourceId": "Ball Point Pens (Pack of 5)",
+    "itemCategoryId": "Stationery",
+    "itemQuantity": "5 units",
+    "item_price": 50,
+    "imageResourceId": "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&q=80&w=600"
+  }
+]
