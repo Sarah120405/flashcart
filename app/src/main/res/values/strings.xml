@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Flash</string>
+    <string name="sweet_tooth">Sweet Tooth</string>
+    <string name="stationery">Stationery</string>
+    <string name="pet_food">Pet Care</string>
+    <string name="packaged_food">Packaged Food</string>
+    <string name="munchies">Munchies</string>
+    <string name="kitchen_essentials">Kitchen Essentials</string>
+    <string name="vegetables">Fresh Vegetables</string>
+    <string name="cleaning_essentials">Cleaning Essentials</string>
+    <string name="bread_biscuit">Bread and Biscuit</string>
+    <string name="bath_body">Bath Body</string>
+    <string name="beverages">Beverages</string>
+    <string name="fresh_fruits">Fresh Fruits</string>
+
+    <string name="apple">Apple</string>
+    <string name="banana">Banana</string>
+    <string name="strawberry">Strawberry</string>
+    <string name="papaya">Papaya</string>
+    <string name="mango">Mango</string>
+    <string name="litchi">Litchi</string>
+    <string name="greenPea">Green Peas</string>
+    <string name="lemon">Lemon</string>
+    <string name="pepsi">Pepsi</string>
+    <string name="maggie">Maggie</string>
+
+    <string name="review_items">Review Items</string>
+    <string name="bill_details">Bill Details</string>
+    <string name="item_total">Item Total</string>
+    <string name="handling_charge">Handling Charge</string>
+    <string name="delivery_fee">Delivery Fee</string>
+    <string name="to_pay">To Pay</string>
+    <string name="remove">Remove</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="added_to_cart">Added to Cart</string>
+    <string name="retry">Retry</string>
+    <string name="internet_unavailable">Oops! Internet unavailable. Please check your internet connection and retry after turning your mobile data or Wifi On</string>
+    <string name="shop_by_category">Shop By Category</string>
+</resources>
